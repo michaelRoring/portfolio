@@ -24,6 +24,14 @@ import { GithubIcon } from "./ui/github";
 export default function Projects() {
   const projectList = [
     {
+      projectName: "FLIN Indonesia",
+      role: "Fullstack web developer",
+      stacks: ["Wordpress", "Elementor", "Lottie Files"],
+      description:
+        "This is the front facing website of the company, built only by myself so I also worked on the design and the backend.",
+      link: "https://flin.co.id/",
+    },
+    {
       projectName: "Voting Dapp - Solana",
       role: "Full stack blockchain developer",
       stacks: ["Rust", "Anchor", "Solana", "Next.js"],

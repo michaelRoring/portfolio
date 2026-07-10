@@ -8,6 +8,16 @@ import {
 export default function WorkExperience() {
   const workExperience = [
     {
+      companyName: "PT. FLIN Consultancy Indonesia",
+      position: "Full stack web developer",
+      startDate: "June 2025",
+      endDate: "present",
+      description: `
+- Developed the company's front-facing website using WordPress and Elementor, and built the backend architecture for lead data management, contributing to ~8k leads/month and a ~20% increase in site traffic.
+- Built an AI agent-orchestrated bank statement cleansing tool for credit analysts, reducing analyst review time and third-party tool costs by 90% — saving approximately 10 hours/week and Rp 8.000.000 per month.
+      `,
+    },
+    {
       companyName: "Devhaus pte. ltd.",
       position: "Full stack web developer",
       startDate: "Jul 2022",
